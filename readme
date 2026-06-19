@@ -1,0 +1,16 @@
+my-portfolio/
+ ├── public/
+ │    └── index.html
+ ├── src/
+ │    ├── components/
+ │    │    ├── Navbar.js
+ │    │    ├── Hero.js
+ │    │    ├── About.js
+ │    │    ├── Projects.js
+ │    │    ├── Contact.js
+ │    │    └── Footer.js
+ │    ├── App.js
+ │    ├── index.js
+ │    └── index.css
+ ├── package.json
+ └── tailwind.config.js
